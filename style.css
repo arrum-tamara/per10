@@ -1,0 +1,504 @@
+
+/* ===== DESAIN UTAMA ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff5f8;
+    color: #59434c;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: linear-gradient(135deg, #e75480, #f58eae, #f7b6c9);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 15px rgba(231, 84, 128, 0.2);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.header p {
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+/* ===== NAVIGASI ===== */
+.navbar {
+    background: white;
+    padding: 18px 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    position: relative;
+}
+
+.navbar a {
+    display: inline-block;
+    color: #d94d7b;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 4px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #e75480;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(231, 84, 128, 0.10);
+}
+
+.container h2 {
+    color: #d94d7b;
+    border-left: 5px solid #e75480;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+/* ===== TABEL ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #e75480;
+    color: white;
+    padding: 15px 10px;
+}
+
+table td {
+    padding: 13px 10px;
+    text-align: center;
+    border-bottom: 1px solid #f8dce6;
+}
+
+table tr:nth-child(even) {
+    background: #fff5f8;
+}
+
+table tr:hover {
+    background: #ffe4ed;
+}
+
+/* ===== FORM ===== */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #efb5c9;
+    border-radius: 9px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #e75480;
+    box-shadow: 0 0 6px rgba(231,84,128,0.25);
+}
+
+textarea {
+    height: 110px;
+}
+
+/* ===== TOMBOL ===== */
+button {
+    background: linear-gradient(135deg, #e75480, #f58eae);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c93668;
+    transform: translateY(-2px);
+}
+
+/* ===== LINK DAN AKSI ===== */
+a {
+    color: #d94d7b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+td a {
+    display: inline-block;
+    padding: 7px 12px;
+    margin: 2px;
+    border-radius: 20px;
+    background: #fce0e9;
+    color: #c93668;
+}
+
+td a:hover {
+    background: #e75480;
+    color: white;
+}
+
+/* ===== TAMPILAN HP ===== */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .navbar a {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+/* ===== BERANDA SCARLETT ===== */
+
+.banner-beranda {
+    background: linear-gradient(135deg, #f8b5ca, #e75480);
+    padding: 55px 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 20px rgba(231, 84, 128, 0.2);
+}
+
+.banner-beranda h2 {
+    color: white;
+    font-size: 30px;
+    border: none;
+    padding: 0;
+}
+
+.banner-beranda p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.tombol-banner {
+    display: inline-block;
+    background: white;
+    color: #d94d7b;
+    padding: 13px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.tombol-banner:hover {
+    background: #ffe4ed;
+    transform: translateY(-3px);
+}
+
+.judul-menu {
+    text-align: center;
+    border: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.kartu-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.kartu {
+    display: block;
+    background: #fff5f8;
+    padding: 28px 18px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #f8dce6;
+    transition: 0.3s;
+    color: #59434c;
+}
+
+.kartu:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(231, 84, 128, 0.15);
+    background: white;
+}
+
+.ikon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.kartu h3 {
+    color: #d94d7b;
+}
+
+.kartu p {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.pesan-beranda {
+    background: #ffe4ed;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    margin-top: 35px;
+    color: #c93668;
+}
+
+@media screen and (max-width: 768px) {
+    .kartu-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner-beranda h2 {
+        font-size: 23px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .kartu-menu {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ===== PERBAIKAN SUSUNAN BERANDA ===== */
+
+.container {
+    display: block;
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+    overflow: hidden;
+}
+
+.banner-beranda {
+    display: block;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.judul-menu {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+.kartu-menu {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.kartu {
+    width: 100%;
+    min-width: 0;
+    padding: 28px 18px;
+    text-align: center;
+}
+
+.pesan-beranda {
+    display: block;
+    width: 100%;
+    margin-top: 35px;
+    text-align: center;
+}
+
+.ikon {
+    font-size: 38px;
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+@media screen and (max-width: 768px) {
+    .kartu-menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ===== HALAMAN PRODUK ===== */
+
+.judul-halaman {
+    margin-bottom: 25px;
+}
+
+.judul-halaman h2 {
+    color: #d94d7b;
+    font-size: 25px;
+}
+
+.judul-halaman p {
+    color: #987783;
+    font-size: 14px;
+}
+
+.tombol-tambah {
+    display: inline-block;
+    background: linear-gradient(135deg, #e75480, #f58eae);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(231,84,128,0.2);
+    transition: 0.3s;
+}
+
+.tombol-tambah:hover {
+    background: #c93668;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tombol-edit {
+    background: #fce0e9;
+    color: #c93668;
+}
+
+.tombol-hapus {
+    background: #ffe1e1;
+    color: #c03955;
+}
+
+.tombol-edit,
+.tombol-hapus {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 20px;
+    margin: 3px;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.tombol-edit:hover {
+    background: #e75480;
+    color: white;
+}
+
+.tombol-hapus:hover {
+    background: #c93655;
+    color: white;
+}
+
+.table-responsive table {
+    min-width: 650px;
+}
+
+
+/* Tampilan kartu total penjualan */
+.kartu-total {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(135deg, #e75480, #f58eae);
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin: 25px 0 35px;
+    box-shadow: 0 5px 15px rgba(231,84,128,.2);
+}
+
+.ikon-total {
+    font-size: 40px;
+    background: rgba(255,255,255,.2);
+    padding: 18px;
+    border-radius: 15px;
+}
+
+.kartu-total p {
+    margin: 0 0 8px;
+    font-size: 15px;
+}
+
+.kartu-total h2 {
+    color: white;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font-size: 28px;
+}
+
+.subjudul-laporan {
+    color: #d94d7b;
+    margin-bottom: 15px;
+}
+
+
+/* Tampilan foto produk Scarlett */
+.foto-produk {
+    width: 85px;
+    height: 100px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid #f8dce6;
+    transition: 0.3s;
+}
+
+.foto-produk:hover {
+    transform: scale(1.15);
+    box-shadow: 0 5px 12px rgba(231,84,128,.2);
+}
+
+.table-responsive table {
+    min-width: 850px;
+}
+
+
+/* Perbaikan ukuran foto produk */
+.table-responsive table td img.foto-produk {
+    width: 85px !important;
+    height: 100px !important;
+    max-width: 85px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+    background: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.table-responsive table td {
+    vertical-align: middle;
+}
